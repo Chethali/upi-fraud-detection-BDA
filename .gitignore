@@ -1,0 +1,22 @@
+# ===== Backend (Python/Flask) =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+venv/
+env/
+uploads/*       # keep folder empty, don't track uploaded CSVs
+
+# ===== Frontend (React/Node.js) =====
+node_modules/
+build/
+dist/
+*.log
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
